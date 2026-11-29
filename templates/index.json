@@ -24,6 +24,18 @@
             "btn_name": "Jetzt entdecken"
           }
         },
+        "item_x9Qk3g": {
+          "type": "item",
+          "settings": {
+            "img1": "shopify://shop_images/oben_c5b2513a-4aa8-4ded-af77-89b336f8f010.jpg",
+            "img2": "shopify://shop_images/Mitte_b3675e26-9d78-4aa7-a567-f96e601f785c.jpg",
+            "img3": "shopify://shop_images/unten_869216fb-0382-4eb5-9650-19ec50dd62c4.jpg",
+            "title": "10 Jahre Herz an Herz",
+            "text": "<p>Die Merinokleidung von ManyMonths begleitet dein Kind über viele Monate. Dank durchdachter Schnitte und umschlagbaren Bündchen wachsen viele Kleidungsstücke einfach mit. Die weiche Wolle ist atmungsaktiv und temperaturausgleichend. Ob bequeme Hosen, kuschelige Mützen oder wärmende Accessoires: ManyMonths vereint natürliche Materialien, Komfort und langlebige Qualität.</p>",
+            "url": "shopify://collections/manymonths-herbst-winter",
+            "btn_name": "Jetzt entdecken"
+          }
+        },
         "beb1387a-20df-4238-a01b-69c08fe7ba72": {
           "type": "item",
           "settings": {
@@ -354,6 +366,7 @@
       },
       "block_order": [
         "item_4Rxt8b",
+        "item_x9Qk3g",
         "beb1387a-20df-4238-a01b-69c08fe7ba72",
         "item_BTFeaX",
         "8fc6288d-372e-45df-a8da-4a794678a4f4",

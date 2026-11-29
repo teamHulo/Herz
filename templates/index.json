@@ -26,6 +26,7 @@
         },
         "item_x9Qk3g": {
           "type": "item",
+          "disabled": true,
           "settings": {
             "img1": "shopify://shop_images/oben_c5b2513a-4aa8-4ded-af77-89b336f8f010.jpg",
             "img2": "shopify://shop_images/Mitte_b3675e26-9d78-4aa7-a567-f96e601f785c.jpg",

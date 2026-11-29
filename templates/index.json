@@ -26,10 +26,9 @@
         },
         "item_x9Qk3g": {
           "type": "item",
-          "disabled": true,
           "settings": {
             "img2": "shopify://shop_images/Mitte_cc06cae4-d067-4b14-84fa-73c08f012b51.jpg",
-            "img3": "shopify://shop_images/Mitte_bdd237f8-6df4-4e23-8007-fb949d175ad0.jpg",
+            "img3": "shopify://shop_images/unten.png",
             "title": "Jubiläumsaktion",
             "text": "",
             "url": "shopify://collections/jubilaumsaktion",

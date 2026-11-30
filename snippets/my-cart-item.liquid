@@ -29,9 +29,11 @@
     <span class="new-label">NEU</span>
   {% endif %}
 
+{% unless product.tags contains 'Jubiläumsaktion' %}
   {% if product.compare_at_price > product.price %}
     <span class="sale-label">Sale</span>
   {% endif %}
+{% endunless %}
 
   {% if product.available == false %}
     <span class="sold-label">Ausverkauft</span>

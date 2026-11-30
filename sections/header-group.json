@@ -16,9 +16,8 @@
       "blocks": {
         "announcement_9kMrpi": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
-            "text": "SOMMER SALE bei ❤️ an ❤️",
+            "text": "10 Jahre Herz an Herz ❤️",
             "link": ""
           }
         },
@@ -38,10 +37,24 @@
             "link": ""
           }
         },
+        "announcement_fAfEzx": {
+          "type": "announcement",
+          "settings": {
+            "text": "Welcome to our store",
+            "link": ""
+          }
+        },
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
             "text": "Herzlich Willkommen bei ❤️ an ❤️",
+            "link": ""
+          }
+        },
+        "announcement_qW8NJr": {
+          "type": "announcement",
+          "settings": {
+            "text": "Welcome to our store",
             "link": ""
           }
         },
@@ -66,7 +79,9 @@
         "announcement_9kMrpi",
         "announcement_gbL8jV",
         "announcement_xUYUmU",
+        "announcement_fAfEzx",
         "announcement-bar-0",
+        "announcement_qW8NJr",
         "announcement_wT4jk6",
         "c6ff20ea-ec23-4a85-8f27-36fe748d7b3c"
       ],

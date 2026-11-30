@@ -26,10 +26,9 @@
         },
         "item_x9Qk3g": {
           "type": "item",
+          "disabled": true,
           "settings": {
-            "img1": "shopify://shop_images/oben.png",
             "img2": "shopify://shop_images/Mitte_450bffeb-add4-41ab-a7c7-eae3749d4241.png",
-            "img3": "shopify://shop_images/Neu_unten.png",
             "title": "Unsere Jubiläumswoche ist da",
             "text": "<p>Vom 1. bis 6. Dezember feiern wir mit einer besonderen Jubiläumsaktion: 10 % Rabatt auf ausgewählte Lieblingsstücke aus unserem Sortiment. Zusätzlich kannst du bei unserer <a href=\"https://www.herzanherz.ch\" target=\"_blank\" title=\"https://www.herzanherz.ch\">Verlosung</a> eine persönliche Beratungen oder Kursteilnahmen nach Wahl gewinnen. Schau vorbei und feiere mit uns.</p>",
             "url": "shopify://collections/jubilaumsaktion",

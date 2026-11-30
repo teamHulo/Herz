@@ -29,8 +29,8 @@
           "disabled": true,
           "settings": {
             "img2": "shopify://shop_images/Mitte_450bffeb-add4-41ab-a7c7-eae3749d4241.png",
-            "title": "Jubiläumsaktion",
-            "text": "",
+            "title": " 10 Jahre Herz an Herz!",
+            "text": "<p>Wir feiern mit 10 % Rabatt auf unsere Lieblingsstücke vom 1. bis 6. Dezember. Ausserdem <a href=\"https://www.herzanherz.ch\" target=\"_blank\" title=\"https://www.herzanherz.ch\">verlosen</a> wir zwei persönliche Beratungen oder Kursteilnahmen nach Wahl. Feiere mit uns! ❤️</p>",
             "url": "shopify://collections/jubilaumsaktion",
             "btn_name": "Jetzt Jubiläumsfavoriten entdecken"
           }

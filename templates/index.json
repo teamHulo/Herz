@@ -12,16 +12,6 @@
     "6b26ce6b-052d-410b-ae1c-e654b23ac8ee": {
       "type": "banner-slide",
       "blocks": {
-        "item_x9Qk3g": {
-          "type": "item",
-          "settings": {
-            "img2": "shopify://shop_images/Mitte_450bffeb-add4-41ab-a7c7-eae3749d4241.png",
-            "title": "Unsere Jubiläumswoche ist da",
-            "text": "<p>Vom 1. bis 6. Dezember feiern wir mit einer besonderen Jubiläumsaktion: <strong>10 % Rabatt </strong>auf ausgewählte Lieblingsstücke aus unserem Sortiment. Zusätzlich kannst du bei unserer <a href=\"https://www.herzanherz.ch\" target=\"_blank\" title=\"https://www.herzanherz.ch\">Verlosung</a> eine persönliche Beratungen oder Kursteilnahmen nach Wahl gewinnen. Schau vorbei und feiere mit uns.</p>",
-            "url": "shopify://collections/jubilaumsaktion",
-            "btn_name": "Jetzt Jubiläumsfavoriten entdecken"
-          }
-        },
         "item_4Rxt8b": {
           "type": "item",
           "settings": {
@@ -245,6 +235,17 @@
             "btn_name": "Jetzt entdecken"
           }
         },
+        "item_x9Qk3g": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "img2": "shopify://shop_images/Mitte_450bffeb-add4-41ab-a7c7-eae3749d4241.png",
+            "title": "Unsere Jubiläumswoche ist da",
+            "text": "<p>Vom 1. bis 6. Dezember feiern wir mit einer besonderen Jubiläumsaktion: <strong>10 % Rabatt </strong>auf ausgewählte Lieblingsstücke aus unserem Sortiment. Zusätzlich kannst du bei unserer <a href=\"https://www.herzanherz.ch\" target=\"_blank\" title=\"https://www.herzanherz.ch\">Verlosung</a> eine persönliche Beratungen oder Kursteilnahmen nach Wahl gewinnen. Schau vorbei und feiere mit uns.</p>",
+            "url": "shopify://collections/jubilaumsaktion",
+            "btn_name": "Jetzt Jubiläumsfavoriten entdecken"
+          }
+        },
         "item_bzRQfG": {
           "type": "item",
           "disabled": true,
@@ -363,7 +364,6 @@
         }
       },
       "block_order": [
-        "item_x9Qk3g",
         "item_4Rxt8b",
         "beb1387a-20df-4238-a01b-69c08fe7ba72",
         "item_BTFeaX",
@@ -382,6 +382,7 @@
         "item_Jc9eFD",
         "item_67rBEb",
         "item_DxngTX",
+        "item_x9Qk3g",
         "item_bzRQfG",
         "item_8xqrhQ",
         "item_FxqWar",

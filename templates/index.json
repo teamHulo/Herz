@@ -12,6 +12,18 @@
     "6b26ce6b-052d-410b-ae1c-e654b23ac8ee": {
       "type": "banner-slide",
       "blocks": {
+        "item_x9Qk3g": {
+          "type": "item",
+          "settings": {
+            "img1": "shopify://shop_images/Sonntag-oben.jpg",
+            "img2": "shopify://shop_images/Sonntag_mitte.jpg",
+            "img3": "shopify://shop_images/Sonntag.Untne_a7a55523-eb4c-46ab-b857-12c45a620767.jpg",
+            "title": "Sonntagsverkauf im Advent",
+            "text": "<p>Entdecke kuschelige Wollkleidung, liebevoll ausgewählte Weihnachtsgeschenke für Babys und Kinder, besondere Geschenke zur Geburt und Schönes fürs Mami.</p><p>Am 13. und 20. Dezember sind wir von 12 bis 17 Uhr für dich da. Bei jedem Einkauf im Laden wartet eine kleine Überraschung auf dich! 🎁</p>",
+            "url": "shopify://collections/weihnachtsgeschenke-guide",
+            "btn_name": "Weihnachtsgeschenke entdecken"
+          }
+        },
         "item_4Rxt8b": {
           "type": "item",
           "settings": {
@@ -235,17 +247,6 @@
             "btn_name": "Jetzt entdecken"
           }
         },
-        "item_x9Qk3g": {
-          "type": "item",
-          "disabled": true,
-          "settings": {
-            "img2": "shopify://shop_images/Mitte_450bffeb-add4-41ab-a7c7-eae3749d4241.png",
-            "title": "Sonntagsverkauf im Advent",
-            "text": "<p>Entdecke kuschelige Wollkleidung, liebevoll ausgewählte Weihnachtsgeschenke für Babys und Kinder, besondere Geschenke zur Geburt und Schönes fürs Mami.</p><p>Am 13. und 20. Dezember sind wir von 12 bis 17 Uhr für dich da. Bei jedem Einkauf im Laden wartet eine kleine Überraschung auf dich! 🎁</p>",
-            "url": "shopify://collections/weihnachtsgeschenke-guide",
-            "btn_name": "Weihnachtsgeschenke entdecken"
-          }
-        },
         "item_bzRQfG": {
           "type": "item",
           "disabled": true,
@@ -364,6 +365,7 @@
         }
       },
       "block_order": [
+        "item_x9Qk3g",
         "item_4Rxt8b",
         "beb1387a-20df-4238-a01b-69c08fe7ba72",
         "item_BTFeaX",
@@ -382,7 +384,6 @@
         "item_Jc9eFD",
         "item_67rBEb",
         "item_DxngTX",
-        "item_x9Qk3g",
         "item_bzRQfG",
         "item_8xqrhQ",
         "item_FxqWar",

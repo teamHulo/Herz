@@ -194,14 +194,6 @@
     "44bac72d-a447-44da-ae70-c2d30bc135ca": {
       "type": "section-brands-list",
       "blocks": {
-        "brand_qWDYUL": {
-          "type": "brand",
-          "settings": {
-            "title": "",
-            "text": "",
-            "url": ""
-          }
-        },
         "eab70983-7a6c-4b4b-afea-815b20de050f": {
           "type": "brand",
           "settings": {
@@ -223,6 +215,14 @@
           "settings": {
             "title": "Ette Tete",
             "text": "<p>Ette Tete ist eine kleine Firma aus Lettland, die Möbel ganz nach der Philosophie von Emmi Pikler und Montessori herstellt. So zum Beispiel das modifizierbare Pikler Dreieck: Damit die Kleinsten sicher klettern, spielen und sich bewegen können und dabei ihre motorischen Fähigkeiten voll entfalten. Auch der Learning Tower ermöglicht den Kinder wichtige Lernerfahrungen, denn sie lieben es, uns bei unserer Arbeit zuzuschauen und aktiv mitzuhelfen.</p>",
+            "url": ""
+          }
+        },
+        "brand_RFUQNC": {
+          "type": "brand",
+          "settings": {
+            "title": "Eve & Olive",
+            "text": "<p>Das deutsche Label EVE + OLIVE steht für nachhaltige Babykleidung aus TENCEL™ Lyocell. Die aus Holz gewonnene Faser ist seidig weich, atmungsaktiv sowie temperatur- und feuchtigkeitsregulierend und bietet eine pflanzliche Alternative zu Wolle/Seide. Mit mitwachsenden Schnitten, zeitlosen Farben und einer fairen Produktion in Portugal setzt EVE + OLIVE auf langlebige Babykleidung.</p>",
             "url": ""
           }
         },
@@ -380,10 +380,10 @@
         }
       },
       "block_order": [
-        "brand_qWDYUL",
         "eab70983-7a6c-4b4b-afea-815b20de050f",
         "b40312e0-43b8-4ed1-94e6-01c514b6c625",
         "9b60bd2b-2000-449e-a3cb-e4082e0e9df0",
+        "brand_RFUQNC",
         "4425d589-b0e5-4d0c-8eda-4e0e2f8b4c1e",
         "da0c2267-22ea-46f8-ba2b-40e93966eaf2",
         "949bc0aa-bb91-4575-9f1a-535c333b23cd",

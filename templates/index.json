@@ -60,6 +60,18 @@
             "btn_name": "Jetzt entdecken"
           }
         },
+        "item_Jc9eFD": {
+          "type": "item",
+          "settings": {
+            "img1": "shopify://shop_images/ein_dufter_Laden_Bienenwachswickelset_Wickel_Kinder_Erkaeltung_Hausmittel2_Kopie.jpg",
+            "img2": "shopify://shop_images/info-erkaeltung-kind_Klein.jpg",
+            "img3": "shopify://shop_images/infobild-mama-baby-nackt_Kopie.jpg",
+            "title": "Erkältungen natürlich begleiten",
+            "text": "<p>Wenn kleine Kinder erkältet sind, ist das für uns Eltern oft schlimm mitanzusehen. Die Naturheilkunde bietet sanfte Möglichkeiten dein Kind bei einer Erkältung zu unterstützen. Wir haben für euch unsere besten Tipps zusammengestellt.</p>",
+            "url": "https://herzanherz-shop.ch/pages/kinder-bei-erkaltungen-fieber-naturlich-begleiten",
+            "btn_name": "Mehr erfahren"
+          }
+        },
         "item_QbwG84": {
           "type": "item",
           "settings": {
@@ -70,18 +82,6 @@
             "text": "<p>Mit den Umstands- & Tragejacken von Fun2beMum geniesst ihr gemeinsame Ausflüge und die Nähe zueinander. Entdecke unterschiedliche Modelle und Farben für Mamas und Papas. Alle Tragejacken eignen sich sowohl fürs Tragen vorne als auch fürs Rückentragen. So bleibt dein Kind nah bei dir, während ihr zusammen die Welt entdeckt.</p>",
             "url": "shopify://collections/umstands-tragejacken",
             "btn_name": "Fun2beMum entdecken"
-          }
-        },
-        "item_JpLrNn": {
-          "type": "item",
-          "settings": {
-            "img1": "shopify://shop_images/Bild_unte_Vivo.jpg",
-            "img2": "shopify://shop_images/Bild_Mitte_Vivo.jpg",
-            "img3": "shopify://shop_images/Bild_oben_Vivo.jpg",
-            "title": "Mit Vivobarefoot ins Abenteuer",
-            "text": "<p>Ob auf dem Spielplatz, im Wald oder unterwegs durch die Stadt: Die Neuheiten von Vivobarefoot machen Lust aufs Entdecken. Der Gobi Sneaker begleitet dein Kind im Alltag, der Tracker Boot als Winterstiefel bei seinen Abenteuern in der kalten Jahreszeit. Entdecke beide Modelle in verschiedenen Farben und den Grössen 20–34.</p>",
-            "url": "shopify://collections/vivobarefoot",
-            "btn_name": "Vivobarfoot entdecken"
           }
         },
         "item_PYBx6f": {
@@ -157,6 +157,19 @@
             "btn_name": "Alles für die Babyzeit"
           }
         },
+        "item_JpLrNn": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "img1": "shopify://shop_images/Bild_unte_Vivo.jpg",
+            "img2": "shopify://shop_images/Bild_Mitte_Vivo.jpg",
+            "img3": "shopify://shop_images/Bild_oben_Vivo.jpg",
+            "title": "Mit Vivobarefoot ins Abenteuer",
+            "text": "<p>Ob auf dem Spielplatz, im Wald oder unterwegs durch die Stadt: Die Neuheiten von Vivobarefoot machen Lust aufs Entdecken. Der Gobi Sneaker begleitet dein Kind im Alltag, der Tracker Boot als Winterstiefel bei seinen Abenteuern in der kalten Jahreszeit. Entdecke beide Modelle in verschiedenen Farben und den Grössen 20–34.</p>",
+            "url": "shopify://collections/vivobarefoot",
+            "btn_name": "Vivobarfoot entdecken"
+          }
+        },
         "item_WxFtCe": {
           "type": "item",
           "disabled": true,
@@ -207,19 +220,6 @@
             "text": "<p>Was zeichnet gute Barfussschuhe aus und worauf solltest du bei der Auswahl achten? In unserem Guide erfährst du, welche Vorteile Barfussschuhe für Kinderfüsse bieten und wie du das passende Modell für dein Kind findest.</p>",
             "url": "shopify://pages/barfuss-schuhe-fur-kinder",
             "btn_name": "Zum Barfussschuh-Guide"
-          }
-        },
-        "item_Jc9eFD": {
-          "type": "item",
-          "disabled": true,
-          "settings": {
-            "img1": "shopify://shop_images/ein_dufter_Laden_Bienenwachswickelset_Wickel_Kinder_Erkaeltung_Hausmittel2_Kopie.jpg",
-            "img2": "shopify://shop_images/info-erkaeltung-kind_Klein.jpg",
-            "img3": "shopify://shop_images/infobild-mama-baby-nackt_Kopie.jpg",
-            "title": "Erkältungen natürlich begleiten",
-            "text": "<p>Wenn kleine Kinder erkältet sind, ist das für uns Eltern oft schlimm mitanzusehen. Die Naturheilkunde bietet sanfte Möglichkeiten dein Kind bei einer Erkältung zu unterstützen. Wir haben für euch unsere besten Tipps zusammengestellt.</p>",
-            "url": "https://herzanherz-shop.ch/pages/kinder-bei-erkaltungen-fieber-naturlich-begleiten",
-            "btn_name": "Mehr erfahren"
           }
         },
         "item_67rBEb": {
@@ -370,19 +370,19 @@
         "item_BTFeaX",
         "beb1387a-20df-4238-a01b-69c08fe7ba72",
         "item_4Rxt8b",
+        "item_Jc9eFD",
         "item_QbwG84",
-        "item_JpLrNn",
         "item_PYBx6f",
         "item_3DwhYH",
         "item_kjyRwm",
         "item_iFhkhf",
         "24910c9d-15a9-4196-9b65-cc074f34c723",
         "item_wkJFCy",
+        "item_JpLrNn",
         "item_WxFtCe",
         "8fc6288d-372e-45df-a8da-4a794678a4f4",
         "item_CVq4Tq",
         "6b0e520e-dd49-4d18-87e8-b1ac9b589495",
-        "item_Jc9eFD",
         "item_67rBEb",
         "item_DxngTX",
         "item_bzRQfG",

@@ -60,18 +60,6 @@
             "btn_name": "Jetzt entdecken"
           }
         },
-        "8fc6288d-372e-45df-a8da-4a794678a4f4": {
-          "type": "item",
-          "settings": {
-            "img1": "shopify://shop_images/oben_28302c0c-57f6-4c6f-a7cb-30fe7e7a7869.jpg",
-            "img2": "shopify://shop_images/Mitte_dff3b9b6-a8ec-41fa-bf75-136e8b118320.jpg",
-            "img3": "shopify://shop_images/Unten_452c2feb-d30d-4829-ba10-ae065d04c64f.jpg",
-            "title": "Jeden Tag ein kleines Licht",
-            "text": "<p>Mit der Festtagsspirale von Grimms wird das Warten auf Weihnachten zu einem liebevollen Familienritual. Jeden Tag wandert eine Kerze ein Stück weiter und die Spirale lässt sich mit passenden Steckfiguren und kleinen Naturschätzen schmücken. So wird die Adventszeit für Kinder sichtbar und erlebbar. Und auch nach Weihnachten begleitet euch die Spirale durch viele weitere Familienfeste.</p>",
-            "url": "shopify://collections/festtagsring-zubehor",
-            "btn_name": "Festtagsspirale entdecken"
-          }
-        },
         "item_QbwG84": {
           "type": "item",
           "settings": {
@@ -180,6 +168,19 @@
             "text": "<p>Zwischen Wickeln, Spielen und Wäschebergen bleibt die Zeit zu zweit manchmal auf der Strecke. Der beliebte Adventskalender und die Kartensets von Paarzeit laden euch zum Reden, Lachen und gemeinsamen Entdecken ein. Dazu findest du bei uns weitere liebevolle Ideen für mehr Nähe und vertraute Momente im Familienalltag.</p>",
             "url": "shopify://collections/partnerschaft",
             "btn_name": "Zeit zu zweit entdecken"
+          }
+        },
+        "8fc6288d-372e-45df-a8da-4a794678a4f4": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "img1": "shopify://shop_images/oben_28302c0c-57f6-4c6f-a7cb-30fe7e7a7869.jpg",
+            "img2": "shopify://shop_images/Mitte_dff3b9b6-a8ec-41fa-bf75-136e8b118320.jpg",
+            "img3": "shopify://shop_images/Unten_452c2feb-d30d-4829-ba10-ae065d04c64f.jpg",
+            "title": "Jeden Tag ein kleines Licht",
+            "text": "<p>Mit der Festtagsspirale von Grimms wird das Warten auf Weihnachten zu einem liebevollen Familienritual. Jeden Tag wandert eine Kerze ein Stück weiter und die Spirale lässt sich mit passenden Steckfiguren und kleinen Naturschätzen schmücken. So wird die Adventszeit für Kinder sichtbar und erlebbar. Und auch nach Weihnachten begleitet euch die Spirale durch viele weitere Familienfeste.</p>",
+            "url": "shopify://collections/festtagsring-zubehor",
+            "btn_name": "Festtagsspirale entdecken"
           }
         },
         "item_CVq4Tq": {
@@ -369,7 +370,6 @@
         "item_BTFeaX",
         "beb1387a-20df-4238-a01b-69c08fe7ba72",
         "item_4Rxt8b",
-        "8fc6288d-372e-45df-a8da-4a794678a4f4",
         "item_QbwG84",
         "item_JpLrNn",
         "item_PYBx6f",
@@ -379,6 +379,7 @@
         "24910c9d-15a9-4196-9b65-cc074f34c723",
         "item_wkJFCy",
         "item_WxFtCe",
+        "8fc6288d-372e-45df-a8da-4a794678a4f4",
         "item_CVq4Tq",
         "6b0e520e-dd49-4d18-87e8-b1ac9b589495",
         "item_Jc9eFD",

@@ -24,18 +24,6 @@
             "btn_name": "Weihnachtsgeschenke entdecken"
           }
         },
-        "item_BTFeaX": {
-          "type": "item",
-          "settings": {
-            "img1": "shopify://shop_images/oben_1e1d4eb8-97cf-4187-a41c-929a51caf06e.jpg",
-            "img2": "shopify://shop_images/Mitte_bb7b929b-8392-4ffa-8e7e-ab24a7979626.jpg",
-            "img3": "shopify://shop_images/unten_15c499ce-40b7-45c8-822b-1c012f38de39.jpg",
-            "title": "Barfussschuhe bis Grösse 34",
-            "text": "<p>Kleine Füsse werden gross. Wir gehen mit. Entdecke unsere Auswahl an warm gefütterten Barfussschuhen von Froddo und Vivobarefoot. Auch für Kindergarten- und Schulkinder findest du bei uns viele schöne Modelle mit flexiblen Sohlen und viel Platz für die Zehen.</p><p>Gerne beraten wir euch persönlich in unserem Laden in Winterthur.</p>",
-            "url": "shopify://collections/warme-schuhe",
-            "btn_name": "Winterschuhe entdecken"
-          }
-        },
         "item_dnDchH": {
           "type": "item",
           "settings": {
@@ -46,6 +34,18 @@
             "text": "<p>Auf der Suche nach einem besonderen Geschenk? Bei uns findest du liebevoll ausgewählte Geschenkideen für kleine und grosse Lieblingsmenschen.</p><p>Oder verschenke mit einem Herz an Herz Gutschein die Freude am Selbstaussuchen. Diesen erhältst du auch bequem per E-Mail.</p>",
             "url": "shopify://collections/all",
             "btn_name": "Gutschein verschenken"
+          }
+        },
+        "item_BTFeaX": {
+          "type": "item",
+          "settings": {
+            "img1": "shopify://shop_images/oben_1e1d4eb8-97cf-4187-a41c-929a51caf06e.jpg",
+            "img2": "shopify://shop_images/Mitte_bb7b929b-8392-4ffa-8e7e-ab24a7979626.jpg",
+            "img3": "shopify://shop_images/unten_15c499ce-40b7-45c8-822b-1c012f38de39.jpg",
+            "title": "Barfussschuhe bis Grösse 34",
+            "text": "<p>Kleine Füsse werden gross. Wir gehen mit. Entdecke unsere Auswahl an warm gefütterten Barfussschuhen von Froddo und Vivobarefoot. Auch für Kindergarten- und Schulkinder findest du bei uns viele schöne Modelle mit flexiblen Sohlen und viel Platz für die Zehen.</p><p>Gerne beraten wir euch persönlich in unserem Laden in Winterthur.</p>",
+            "url": "shopify://collections/warme-schuhe",
+            "btn_name": "Winterschuhe entdecken"
           }
         },
         "beb1387a-20df-4238-a01b-69c08fe7ba72": {
@@ -379,8 +379,8 @@
       },
       "block_order": [
         "item_x9Qk3g",
-        "item_BTFeaX",
         "item_dnDchH",
+        "item_BTFeaX",
         "beb1387a-20df-4238-a01b-69c08fe7ba72",
         "item_4Rxt8b",
         "item_Jc9eFD",

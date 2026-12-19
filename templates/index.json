@@ -36,6 +36,18 @@
             "btn_name": "Winterschuhe entdecken"
           }
         },
+        "item_dnDchH": {
+          "type": "item",
+          "settings": {
+            "img1": "shopify://shop_images/oben-neu.jpg",
+            "img2": "shopify://shop_images/Mitte_neu.jpg",
+            "img3": "shopify://shop_images/unten-neu.jpg",
+            "title": "Noch ein Weihnachtswunsch offen?",
+            "text": "<p>Auf der Suche nach einem besonderen Geschenk? Bei uns findest du liebevoll ausgewählte Geschenkideen für kleine und grosse Lieblingsmenschen.</p><p>Oder verschenke mit einem Herz an Herz Gutschein die Freude am Selbstaussuchen. Diesen erhältst du auch bequem per E-Mail.</p>",
+            "url": "shopify://collections/all",
+            "btn_name": "Gutschein verschenken"
+          }
+        },
         "beb1387a-20df-4238-a01b-69c08fe7ba72": {
           "type": "item",
           "settings": {
@@ -368,6 +380,7 @@
       "block_order": [
         "item_x9Qk3g",
         "item_BTFeaX",
+        "item_dnDchH",
         "beb1387a-20df-4238-a01b-69c08fe7ba72",
         "item_4Rxt8b",
         "item_Jc9eFD",

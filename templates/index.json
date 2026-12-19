@@ -32,7 +32,7 @@
             "img3": "shopify://shop_images/unten-neu.jpg",
             "title": "Von Herzen schenken",
             "text": "<p>Auf der Suche nach einem besonderen Geschenk? Bei uns findest du liebevoll ausgewählte Geschenkideen für kleine und grosse Lieblingsmenschen. Oder verschenke mit einem Herz an Herz <strong>Gutschein</strong> die Freude am Selbstaussuchen. Diesen erhältst du auch bequem per E-Mail.</p>",
-            "url": "shopify://collections/all",
+            "url": "shopify://collections/gutscheine",
             "btn_name": "Gutschein verschenken"
           }
         },

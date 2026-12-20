@@ -12,18 +12,6 @@
     "6b26ce6b-052d-410b-ae1c-e654b23ac8ee": {
       "type": "banner-slide",
       "blocks": {
-        "item_x9Qk3g": {
-          "type": "item",
-          "settings": {
-            "img1": "shopify://shop_images/Sonntag_mitte.-Finaljpg.jpg",
-            "img2": "shopify://shop_images/Mitte_Slider.jpg",
-            "img3": "shopify://shop_images/Oben_dba4a8dd-3718-4732-bb80-6f32060e9d63.jpg",
-            "title": "Sonntagsverkauf im Advent",
-            "text": "<p>Entdecke kuschelige Wollkleidung, liebevoll ausgewählte Weihnachtsgeschenke für Babys und Kinder, besondere Geschenke zur Geburt und Schönes fürs Mami.</p><p>Diesen Sonntag, 20. Dezember, sind wir von 12 bis 17 Uhr für dich da. Bei jedem Einkauf im Laden wartet eine kleine Überraschung auf dich! 🎁</p>",
-            "url": "https://herzanherz-shop.ch/pages/weihnachtsgeschenke-guide",
-            "btn_name": "Weihnachtsgeschenke entdecken"
-          }
-        },
         "item_dnDchH": {
           "type": "item",
           "settings": {
@@ -167,6 +155,19 @@
             "text": "<p>Bei uns findest du alles, was dein Kind in den verschiedenen Phasen des Aufwachsens stärkt und begleitet. Von sorgfältig ausgewählten Produkten für Schlaf, Tragen, Essen und Spielen bis hin zu Wissen, <a href=\"https://www.herzanherz.ch/kurse/\" target=\"_blank\" title=\"https://www.herzanherz.ch/kurse/\">Kursen</a> und persönlicher <a href=\"https://www.herzanherz.ch/beratungen/\" target=\"_blank\" title=\"https://www.herzanherz.ch/beratungen/\">Beratung</a> : Wir denken Wohlbefinden ganzheitlich. Uns ist wichtig, dass Kinder sich sicher, gesehen und geborgen fühlen dürfen und dass Eltern im Alltag Unterstützung finden, die stärkt statt verunsichert.&nbsp;</p>",
             "url": "https://herzanherz-shop.ch/collections/babyzeit",
             "btn_name": "Alles für die Babyzeit"
+          }
+        },
+        "item_x9Qk3g": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "img1": "shopify://shop_images/Sonntag_mitte.-Finaljpg.jpg",
+            "img2": "shopify://shop_images/Mitte_Slider.jpg",
+            "img3": "shopify://shop_images/Oben_dba4a8dd-3718-4732-bb80-6f32060e9d63.jpg",
+            "title": "Sonntagsverkauf im Advent",
+            "text": "<p>Entdecke kuschelige Wollkleidung, liebevoll ausgewählte Weihnachtsgeschenke für Babys und Kinder, besondere Geschenke zur Geburt und Schönes fürs Mami.</p><p>Diesen Sonntag, 20. Dezember, sind wir von 12 bis 17 Uhr für dich da. Bei jedem Einkauf im Laden wartet eine kleine Überraschung auf dich! 🎁</p>",
+            "url": "https://herzanherz-shop.ch/pages/weihnachtsgeschenke-guide",
+            "btn_name": "Weihnachtsgeschenke entdecken"
           }
         },
         "item_JpLrNn": {
@@ -378,7 +379,6 @@
         }
       },
       "block_order": [
-        "item_x9Qk3g",
         "item_dnDchH",
         "item_BTFeaX",
         "beb1387a-20df-4238-a01b-69c08fe7ba72",
@@ -391,6 +391,7 @@
         "item_iFhkhf",
         "24910c9d-15a9-4196-9b65-cc074f34c723",
         "item_wkJFCy",
+        "item_x9Qk3g",
         "item_JpLrNn",
         "item_WxFtCe",
         "8fc6288d-372e-45df-a8da-4a794678a4f4",

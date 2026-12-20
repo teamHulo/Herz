@@ -14,13 +14,6 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
-        "announcement_fAfEzx": {
-          "type": "announcement",
-          "settings": {
-            "text": "🎄 Sonntagsverkauf am 20. Dezember von 12–17 Uhr. Wir beschenken dich! 🎁",
-            "link": ""
-          }
-        },
         "announcement_gbL8jV": {
           "type": "announcement",
           "settings": {
@@ -33,6 +26,14 @@
           "disabled": true,
           "settings": {
             "text": "Herzlich Willkommen bei ❤️ an ❤️",
+            "link": ""
+          }
+        },
+        "announcement_fAfEzx": {
+          "type": "announcement",
+          "disabled": true,
+          "settings": {
+            "text": "🎄 Sonntagsverkauf am 20. Dezember von 12–17 Uhr. Wir beschenken dich! 🎁",
             "link": ""
           }
         },
@@ -70,9 +71,9 @@
         }
       },
       "block_order": [
-        "announcement_fAfEzx",
         "announcement_gbL8jV",
         "announcement-bar-0",
+        "announcement_fAfEzx",
         "announcement_xUYUmU",
         "announcement_qW8NJr",
         "announcement_wT4jk6",

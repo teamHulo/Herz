@@ -21,19 +21,18 @@
             "link": ""
           }
         },
+        "announcement_fAfEzx": {
+          "type": "announcement",
+          "settings": {
+            "text": "🎁 Noch auf Geschenksuche? Unsere Gutscheine erhältst du auch bequem per E-Mail.",
+            "link": ""
+          }
+        },
         "announcement-bar-0": {
           "type": "announcement",
           "disabled": true,
           "settings": {
             "text": "Herzlich Willkommen bei ❤️ an ❤️",
-            "link": ""
-          }
-        },
-        "announcement_fAfEzx": {
-          "type": "announcement",
-          "disabled": true,
-          "settings": {
-            "text": "🎄 Sonntagsverkauf am 20. Dezember von 12–17 Uhr. Wir beschenken dich! 🎁",
             "link": ""
           }
         },
@@ -72,8 +71,8 @@
       },
       "block_order": [
         "announcement_gbL8jV",
-        "announcement-bar-0",
         "announcement_fAfEzx",
+        "announcement-bar-0",
         "announcement_xUYUmU",
         "announcement_qW8NJr",
         "announcement_wT4jk6",

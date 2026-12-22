@@ -28,19 +28,19 @@
             "link": ""
           }
         },
-        "announcement-bar-0": {
-          "type": "announcement",
-          "disabled": true,
-          "settings": {
-            "text": "Herzlich Willkommen bei ❤️ an ❤️",
-            "link": ""
-          }
-        },
         "announcement_xUYUmU": {
           "type": "announcement",
           "disabled": true,
           "settings": {
             "text": "🎄 Über die Festtage für dich da! Am 24. & 31. Dezember von 9.30 bis 16 Uhr geöffnet.",
+            "link": ""
+          }
+        },
+        "announcement-bar-0": {
+          "type": "announcement",
+          "disabled": true,
+          "settings": {
+            "text": "Herzlich Willkommen bei ❤️ an ❤️",
             "link": ""
           }
         },
@@ -72,8 +72,8 @@
       "block_order": [
         "announcement_gbL8jV",
         "announcement_fAfEzx",
-        "announcement-bar-0",
         "announcement_xUYUmU",
+        "announcement-bar-0",
         "announcement_qW8NJr",
         "announcement_wT4jk6",
         "c6ff20ea-ec23-4a85-8f27-36fe748d7b3c"

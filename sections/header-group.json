@@ -16,7 +16,6 @@
       "blocks": {
         "announcement_xUYUmU": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
             "text": "🎄 Über die Festtage für dich da! Am 24. & 31. Dezember von 9.30 bis 16 Uhr geöffnet.",
             "link": ""

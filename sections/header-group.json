@@ -14,10 +14,11 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
-        "announcement_gbL8jV": {
+        "announcement_xUYUmU": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
-            "text": "🎄 Weihnachtsversand per A-Post bis 22.12., 15 Uhr | Kostenlose Abholung im Laden bis 24.12., 16 Uhr",
+            "text": "🎄 Über die Festtage für dich da! Am 24. & 31. Dezember von 9.30 bis 16 Uhr geöffnet.",
             "link": ""
           }
         },
@@ -28,11 +29,11 @@
             "link": ""
           }
         },
-        "announcement_xUYUmU": {
+        "announcement_gbL8jV": {
           "type": "announcement",
           "disabled": true,
           "settings": {
-            "text": "🎄 Über die Festtage für dich da! Am 24. & 31. Dezember von 9.30 bis 16 Uhr geöffnet.",
+            "text": "🎄 Weihnachtsversand per A-Post bis 22.12., 15 Uhr | Kostenlose Abholung im Laden bis 24.12., 16 Uhr",
             "link": ""
           }
         },
@@ -70,9 +71,9 @@
         }
       },
       "block_order": [
-        "announcement_gbL8jV",
-        "announcement_fAfEzx",
         "announcement_xUYUmU",
+        "announcement_fAfEzx",
+        "announcement_gbL8jV",
         "announcement-bar-0",
         "announcement_qW8NJr",
         "announcement_wT4jk6",

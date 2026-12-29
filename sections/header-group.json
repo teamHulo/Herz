@@ -17,12 +17,13 @@
         "announcement_xUYUmU": {
           "type": "announcement",
           "settings": {
-            "text": "🎄 Über die Festtage für dich da! Am 24. & 31. Dezember von 9.30 bis 16 Uhr geöffnet.",
+            "text": "🎄 Über die Festtage für dich da! Am 31. Dezember von 9.30 bis 16 Uhr geöffnet.",
             "link": ""
           }
         },
         "announcement_fAfEzx": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "🎁 Noch auf Geschenksuche? Unsere Gutscheine erhältst du auch bequem per E-Mail.",
             "link": ""

@@ -14,18 +14,25 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
+        "announcement_xUYUmU": {
+          "type": "announcement",
+          "settings": {
+            "text": "✨ Wir wünschen dir und deiner Familie einen wundervollen Start ins neue Jahr!",
+            "link": ""
+          }
+        },
+        "announcement_qW8NJr": {
+          "type": "announcement",
+          "settings": {
+            "text": "❤️ Persönlich beraten, mit Liebe ausgewählt – online und in der Winterthurer Altstadt.",
+            "link": ""
+          }
+        },
         "announcement-bar-0": {
           "type": "announcement",
           "disabled": true,
           "settings": {
             "text": "Herzlich Willkommen bei ❤️ an ❤️",
-            "link": ""
-          }
-        },
-        "announcement_xUYUmU": {
-          "type": "announcement",
-          "settings": {
-            "text": "✨ Wir wünschen dir und deiner Familie einen wundervollen Start ins neue Jahr!",
             "link": ""
           }
         },
@@ -42,14 +49,6 @@
           "disabled": true,
           "settings": {
             "text": "🎁 Noch auf Geschenksuche? Unsere Gutscheine erhältst du auch bequem per E-Mail.",
-            "link": ""
-          }
-        },
-        "announcement_qW8NJr": {
-          "type": "announcement",
-          "disabled": true,
-          "settings": {
-            "text": "Welcome to our store",
             "link": ""
           }
         },
@@ -71,11 +70,11 @@
         }
       },
       "block_order": [
-        "announcement-bar-0",
         "announcement_xUYUmU",
+        "announcement_qW8NJr",
+        "announcement-bar-0",
         "announcement_gbL8jV",
         "announcement_fAfEzx",
-        "announcement_qW8NJr",
         "announcement_wT4jk6",
         "c6ff20ea-ec23-4a85-8f27-36fe748d7b3c"
       ],

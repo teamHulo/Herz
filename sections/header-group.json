@@ -14,18 +14,18 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
-        "announcement_xUYUmU": {
-          "type": "announcement",
-          "settings": {
-            "text": "🎄 Über die Festtage für dich da! Am 31. Dezember von 9.30 bis 16 Uhr geöffnet.",
-            "link": ""
-          }
-        },
-        "announcement_fAfEzx": {
+        "announcement-bar-0": {
           "type": "announcement",
           "disabled": true,
           "settings": {
-            "text": "🎁 Noch auf Geschenksuche? Unsere Gutscheine erhältst du auch bequem per E-Mail.",
+            "text": "Herzlich Willkommen bei ❤️ an ❤️",
+            "link": ""
+          }
+        },
+        "announcement_xUYUmU": {
+          "type": "announcement",
+          "settings": {
+            "text": "✨ Wir wünschen dir und deiner Familie einen wundervollen Start ins neue Jahr!",
             "link": ""
           }
         },
@@ -37,11 +37,11 @@
             "link": ""
           }
         },
-        "announcement-bar-0": {
+        "announcement_fAfEzx": {
           "type": "announcement",
           "disabled": true,
           "settings": {
-            "text": "Herzlich Willkommen bei ❤️ an ❤️",
+            "text": "🎁 Noch auf Geschenksuche? Unsere Gutscheine erhältst du auch bequem per E-Mail.",
             "link": ""
           }
         },
@@ -71,10 +71,10 @@
         }
       },
       "block_order": [
-        "announcement_xUYUmU",
-        "announcement_fAfEzx",
-        "announcement_gbL8jV",
         "announcement-bar-0",
+        "announcement_xUYUmU",
+        "announcement_gbL8jV",
+        "announcement_fAfEzx",
         "announcement_qW8NJr",
         "announcement_wT4jk6",
         "c6ff20ea-ec23-4a85-8f27-36fe748d7b3c"
